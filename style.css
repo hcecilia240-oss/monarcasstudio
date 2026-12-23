@@ -13,4 +13,8 @@ input,select,textarea{width:100%;font:16px system-ui;padding:10px;background:#11
 dialog{border:0;padding:0;background:#000}dialog img{display:block;max-width:95vw;max-height:88vh}dialog::backdrop{background:#000d}
 #intro{position:fixed;inset:0;z-index:20;background:#000;display:grid;place-items:center;cursor:pointer;animation:out .6s 2.4s forwards}#intro img{width:min(80vw,420px);animation:in 2s both}
 @keyframes in{from{opacity:0;transform:scale(.5) rotate(-8deg);filter:brightness(0)}60%{filter:brightness(1.6)}}@keyframes out{to{opacity:0;visibility:hidden}}
-@media(prefers-reduced-motion:reduce){#intro{display:none}html{scroll-behavior:auto}}
+.ig{display:inline-flex;align-items:center;gap:10px;padding:12px 22px;border:2px solid #c9a24b;border-radius:40px;color:#c9a24b;font-weight:700;text-decoration:none;transition:transform .25s,background .25s,color .25s,border-color .25s}
+.ig svg{transition:transform .4s}
+.ig:hover,.ig:focus-visible{color:#fff;border-color:transparent;background:linear-gradient(45deg,#f09433,#dc2743,#bc1888);transform:translateY(-3px)}
+.ig:hover svg,.ig:focus-visible svg{transform:rotate(-12deg) scale(1.15)}
+@media(prefers-reduced-motion:reduce){#intro{display:none}html{scroll-behavior:auto}.ig,.ig svg{transition:none}.ig:hover,.ig:hover svg,.ig:focus-visible,.ig:focus-visible svg{transform:none}}
