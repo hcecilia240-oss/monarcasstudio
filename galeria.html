@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Galería · Monarcas Tattoo Estudio</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&display=swap">
+<link rel="stylesheet" href="style.css">
+<style>
+.gal{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(160px,1fr))}
+.gal img,.gal video{width:100%;aspect-ratio:1;object-fit:cover;display:block;border-radius:6px;border:1px solid #5c4a22}
+</style>
+</head>
+<body>
+<header><img class="logo" src="assets/logo.png" alt="Monarcas Tattoo Estudio"><h1>Galería de trabajos</h1><p>Algunos ejemplos de lo que hacemos en el estudio. Tocá una foto para verla grande.</p></header>
+<section>
+<div class="gal">
+<button class="zoom"><img src="assets/realismo.jpg" alt="Trabajo de realismo"></button>
+<button class="zoom"><img src="assets/trabajo-1.jpg" alt="Trabajo del estudio"></button>
+<button class="zoom"><img src="assets/neotradicional.jpg" alt="Trabajo neotradicional"></button>
+<button class="zoom"><img src="assets/puntillismo.jpg" alt="Trabajo de puntillismo"></button>
+<button class="zoom"><img src="assets/trabajo-2.jpg" alt="Trabajo del estudio"></button>
+<video src="assets/video-1.mp4" muted loop playsinline controls preload="metadata"></video>
+<video src="assets/video-2.mp4" muted loop playsinline controls preload="metadata"></video>
+<video src="assets/video-3.mp4" muted loop playsinline controls preload="metadata"></video>
+</div>
+</section>
+<section style="text-align:center"><p>¿Te gustó algo? Pedí tu turno.</p><p><a class="btn" href="index.html#turnos">Pedir turno</a></p><p><a href="https://instagram.com/monarcas_tattooestudio" target="_blank" rel="noopener">Más trabajos en Instagram</a></p></section>
+<dialog><img alt="" title="Tocá para cerrar"></dialog>
+<script>
+const d=document.querySelector('dialog');
+document.querySelectorAll('button.zoom').forEach(b=>b.onclick=()=>{d.firstChild.src=b.firstChild.src;d.showModal()});
+d.onclick=()=>d.close();
+</script>
+</body>
+</html>
